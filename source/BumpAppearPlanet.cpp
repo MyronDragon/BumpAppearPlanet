@@ -38,7 +38,7 @@ void BumpAppearPlanet::exeWait() {
 void BumpAppearPlanet::exeBumpOut() {
     if (MR::isFirstStep(this)) {
         MR::startBck(this, "BumpAppearPlanetPush", nullptr);
-        MR::startSound(this, "SE_OJ_BUMP_APPEAR_PLN_OUT", -1, -1);
+        MR::startActionSound(this, "OjBumpAppearPlnOut", -1, -1, -1);
         MR::validateCollisionParts(_C4);
     }
 }
@@ -46,7 +46,7 @@ void BumpAppearPlanet::exeBumpOut() {
 void BumpAppearPlanet::exeBumpIn() {
     if (MR::isFirstStep(this)) {
         MR::startBck(this, "BumpAppearPlanetPull", nullptr);
-        MR::startSound(this, "SE_OJ_BUMP_APPEAR_PLN_IN", -1, -1);
+        MR::startActionSound(this, "OjBumpAppearPlnIn", -1, -1, -1);
     }
 
     if (MR::isBckStopped(this)) {
