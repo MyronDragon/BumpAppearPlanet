@@ -1,0 +1,24 @@
+{
+  "Name": "Gold Leaf : Bunny Chase Planet",
+  "Author": "Myron Dragon",
+  "Description": "The Star Bunny Chase planet at the end of the first star of Gold Leaf Galaxy to SMG2.",
+  "InstallDependencies": [ "Syati_ObjectFactories", "Syati_Init" ],
+  "SupportedGames": [
+    "SB4E",
+    "SB4P",
+    "SB4J",
+    "SB4W",
+    "SB4K"
+  ],
+  "ModuleData": [
+    {
+      "ProductMapObj": [
+        {
+          "Name": "BumpAppearPlanet",
+          "Function": "createExtActor<BumpAppearPlanet>",
+          "Include": "BumpAppearPlanet.h"
+        }
+      ]
+    }
+  ]
+}
